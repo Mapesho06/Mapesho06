@@ -1,26 +1,25 @@
 ¡Hola! Soy Lidia Manjón 🙂
 
-Estudiante de 2º curso de Desarrollo de Aplicaciones Web (DAW).  
-Tras un primer año construyendo las bases de la programación, sigo practicando y consolidando conceptos paso a paso, con especial interés por la lógica del backend y el trabajo con bases de datos.
+Desarrolladora **Full-Stack junior**, estudiante de 2º de DAW y en prácticas. Me gusta especialmente la parte de **webs accesibles**: pasar un diseño de Figma a una web que funcione bien y que pueda usar todo el mundo.
 
-🌱 Bases técnicas (en constante aprendizaje)
+Antes de la tecnología trabajé más de diez años con personas (ámbito social, cooperación y coordinación de equipos), y eso se nota en cómo trabajo en equipo.
 
-- **Programación:** Fundamentos de Java y lógica orientada a objetos (POO).
-- **Prácticas con otros lenguajes:** Nociones iniciales de JavaScript y primeros scripts en Python para afianzar estructuras de datos y lógica básica.
-- **Bases de datos:** Consultas básicas y diseño relacional con SQL (MySQL).
-- **Frontend básico:** Estructura con HTML5, estilos con CSS3 y pequeñas interacciones.
-- **Herramientas:** Primeros pasos con Git y GitHub para documentar y ordenar mis prácticas, trabajando con VS Code y entornos de desarrollo.
+### 🛠️ Con qué trabajo
+- **Frontend:** React, Next.js, TypeScript, JavaScript, HTML5, CSS3, Tailwind CSS
+- **Diseño:** Figma, accesibilidad web (WCAG)
+- **Backend:** Node.js, NestJS, PostgreSQL, PHP
+- **Herramientas:** Git, GitHub, VS Code
 
-🎯 Objetivo actual
+### 🌱 Ahora mismo
+- Construyendo mi primer proyecto **full-stack** (Next.js + NestJS + PostgreSQL).
 
-- Seguir perdiendo el miedo al código y afianzar buenas prácticas de documentación y control de versiones.
-- Aprender el desarrollo en entorno servidor y despliegue durante este 2º curso.
+### 🔒 Proyectos privados
+- **Web de marca personal** para una profesional: accesible (WCAG AA) y bilingüe (castellano/catalán). HTML, CSS y JavaScript.
+- **Proyecto de prácticas:** desarrollo frontend con React, TypeScript y Tailwind en un equipo real.
 
-🌐 Idiomas
+### 🌐 Idiomas
+- **Español:** nativo
+- **Inglés:** B2, con soltura en conversación
 
-- **Español:** Nativo
-- **Inglés:** B2 (Intermedio alto) | Buena soltura en conversación gracias a experiencia viviendo en el extranjero.
-
-📫 Contacto
-
+### 📫 Contacto
 - LinkedIn: https://www.linkedin.com/in/lidiamanjon/
