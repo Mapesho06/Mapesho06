@@ -13,8 +13,10 @@ Antes de la tecnología trabajé más de diez años con personas (ámbito social
 ### 🌱 Ahora mismo
 - Construyendo mi primer proyecto **full-stack** (Next.js + NestJS + PostgreSQL).
 
-### 🔒 Proyectos privados
-- **Web de marca personal** para una profesional: accesible (WCAG AA) y bilingüe (castellano/catalán). HTML, CSS y JavaScript.
+### 🌍 Proyecto real
+- **[m-busanya-web](https://github.com/Mapesho06/m-busanya-web):** web de marca personal para una profesional. Accesible (WCAG AA) y bilingüe (castellano/catalán). HTML, CSS y JavaScript.
+
+### 🔒 Proyecto privado
 - **Proyecto de prácticas:** desarrollo frontend con React, TypeScript y Tailwind en un equipo real.
 
 ### 🌐 Idiomas
